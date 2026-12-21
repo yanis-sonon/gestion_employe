@@ -1,0 +1,176 @@
+.page-employe {
+    padding: 25px 0 40px
+}
+
+.page-employe .container {
+    width: 97%;
+    margin: auto
+}
+
+.page-entete {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-bottom: 22px
+}
+
+.page-entete h1 {
+    color: var(--titre);
+    font-size: 26px;
+    margin-bottom: 6px
+}
+
+.page-entete p {
+    color: var(--text-secondary)
+}
+
+.formulaire-employe,
+.detail-employe,
+.confirmation-employe {
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 22px;
+    max-width: 850px;
+    margin: 0 auto
+}
+
+.formulaire-employe h2,
+.detail-employe h2 {
+    color: var(--titre);
+    margin-bottom: 18px;
+    font-size: 20px
+}
+
+.champs-employe {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 17px
+}
+
+.champ-employe {
+    display: flex;
+    flex-direction: column;
+    gap: 7px
+}
+
+.champ-employe label {
+    font-weight: 600;
+    font-size: 14px
+}
+
+.champ-employe input,
+.champ-employe select,
+.champ-employe textarea {
+    width: 100%;
+    padding: 11px 12px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    outline: none;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: var(--text);
+    background: #fff
+}
+
+.champ-employe input:focus,
+.champ-employe select:focus {
+    border-color: var(--btn);
+    box-shadow: 0 0 0 2px rgba(85, 32, 165, .10)
+}
+
+.champ-large {
+    grid-column: 1/-1
+}
+
+.form-actions,
+.detail-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 22px
+}
+
+.btn-secondaire {
+    display: inline-block;
+    padding: 10px 14px;
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--titre);
+    background: #fff
+}
+
+.btn-secondaire:hover {
+    background: var(--fond-secondary)
+}
+
+.detail-grille {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0 25px
+}
+
+.detail-ligne {
+    padding: 14px 0;
+    border-bottom: 1px solid var(--border)
+}
+
+.detail-ligne p {
+    color: var(--text-secondary);
+    font-size: 13px;
+    margin-bottom: 6px
+}
+
+.detail-ligne strong {
+    color: var(--text);
+    font-size: 15px
+}
+
+.confirmation-employe {
+    max-width: 600px;
+    text-align: center;
+    padding: 30px
+}
+
+.confirmation-employe .icone {
+    font-size: 42px;
+    margin-bottom: 12px
+}
+
+.confirmation-employe h1 {
+    color: var(--titre);
+    font-size: 23px;
+    margin-bottom: 10px
+}
+
+.confirmation-employe p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 20px
+}
+
+@media(max-width:650px) {
+    .page-employe {
+        padding: 15px 0 30px
+    }
+
+    .formulaire-employe,
+    .detail-employe {
+        padding: 16px
+    }
+
+    .champs-employe,
+    .detail-grille {
+        grid-template-columns: 1fr
+    }
+
+    .champ-large {
+        grid-column: auto
+    }
+
+    .page-entete h1 {
+        font-size: 22px
+    }
+}
